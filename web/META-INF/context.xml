@@ -1,0 +1,6 @@
+<Context>
+    <Resource name="jdbc/MailingList" type="javax.sql.DataSource" auth="Container"
+              factory="org.apache.tomcat.jdbc.pool.DataSourceFactory"
+              driverClassName="org.sqlite.JDBC" url="jdbc:sqlite:${catalina.base}/temp/mailing-list.db"
+              initialSize="1" minIdle="1" maxActive="4" maxWait="4000"/>
+</Context>
